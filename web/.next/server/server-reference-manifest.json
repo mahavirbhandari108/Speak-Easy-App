@@ -1,0 +1,82 @@
+{
+  "node": {
+    "0bd66138d68fc13ea3462c84310cf0fdb88fd833": {
+      "workers": {
+        "app/(main)/courses/page": "(action-browser)/./node_modules/.pnpm/next@14.2.21_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-progress.ts%22%2C%5B%22%24%24ACTION_2%22%2C%22refillHearts%22%2C%22%24%24ACTION_0%22%2C%22upsertUserProgress%22%2C%22reduceHearts%22%2C%22%24%24ACTION_1%22%5D%5D%5D&__client_imported__=true!",
+        "app/(main)/shop/page": "(action-browser)/./node_modules/.pnpm/next@14.2.21_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-progress.ts%22%2C%5B%22%24%24ACTION_2%22%2C%22refillHearts%22%2C%22%24%24ACTION_0%22%2C%22upsertUserProgress%22%2C%22reduceHearts%22%2C%22%24%24ACTION_1%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-subscription.ts%22%2C%5B%22createStripeUrl%22%2C%22%24%24ACTION_0%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/(main)/courses/page": "action-browser",
+        "app/(main)/shop/page": "action-browser"
+      }
+    },
+    "14f623eee81ea407543037db87376ff1f8f0dd18": {
+      "workers": {
+        "app/(main)/courses/page": "(action-browser)/./node_modules/.pnpm/next@14.2.21_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-progress.ts%22%2C%5B%22%24%24ACTION_2%22%2C%22refillHearts%22%2C%22%24%24ACTION_0%22%2C%22upsertUserProgress%22%2C%22reduceHearts%22%2C%22%24%24ACTION_1%22%5D%5D%5D&__client_imported__=true!",
+        "app/(main)/shop/page": "(action-browser)/./node_modules/.pnpm/next@14.2.21_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-progress.ts%22%2C%5B%22%24%24ACTION_2%22%2C%22refillHearts%22%2C%22%24%24ACTION_0%22%2C%22upsertUserProgress%22%2C%22reduceHearts%22%2C%22%24%24ACTION_1%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-subscription.ts%22%2C%5B%22createStripeUrl%22%2C%22%24%24ACTION_0%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/(main)/courses/page": "action-browser",
+        "app/(main)/shop/page": "action-browser"
+      }
+    },
+    "4cce33e9e6918f38f6c31a8fae00ebdc8bbf7234": {
+      "workers": {
+        "app/(main)/courses/page": "(action-browser)/./node_modules/.pnpm/next@14.2.21_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-progress.ts%22%2C%5B%22%24%24ACTION_2%22%2C%22refillHearts%22%2C%22%24%24ACTION_0%22%2C%22upsertUserProgress%22%2C%22reduceHearts%22%2C%22%24%24ACTION_1%22%5D%5D%5D&__client_imported__=true!",
+        "app/(main)/shop/page": "(action-browser)/./node_modules/.pnpm/next@14.2.21_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-progress.ts%22%2C%5B%22%24%24ACTION_2%22%2C%22refillHearts%22%2C%22%24%24ACTION_0%22%2C%22upsertUserProgress%22%2C%22reduceHearts%22%2C%22%24%24ACTION_1%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-subscription.ts%22%2C%5B%22createStripeUrl%22%2C%22%24%24ACTION_0%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/(main)/courses/page": "action-browser",
+        "app/(main)/shop/page": "action-browser"
+      }
+    },
+    "91bbf2935b67ea7a82d0de4c562a895d0c1b728f": {
+      "workers": {
+        "app/(main)/courses/page": "(action-browser)/./node_modules/.pnpm/next@14.2.21_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-progress.ts%22%2C%5B%22%24%24ACTION_2%22%2C%22refillHearts%22%2C%22%24%24ACTION_0%22%2C%22upsertUserProgress%22%2C%22reduceHearts%22%2C%22%24%24ACTION_1%22%5D%5D%5D&__client_imported__=true!",
+        "app/(main)/shop/page": "(action-browser)/./node_modules/.pnpm/next@14.2.21_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-progress.ts%22%2C%5B%22%24%24ACTION_2%22%2C%22refillHearts%22%2C%22%24%24ACTION_0%22%2C%22upsertUserProgress%22%2C%22reduceHearts%22%2C%22%24%24ACTION_1%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-subscription.ts%22%2C%5B%22createStripeUrl%22%2C%22%24%24ACTION_0%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/(main)/courses/page": "action-browser",
+        "app/(main)/shop/page": "action-browser"
+      }
+    },
+    "ad694f4ee0cd4d89caefd0799065d97021b17f06": {
+      "workers": {
+        "app/(main)/courses/page": "(action-browser)/./node_modules/.pnpm/next@14.2.21_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-progress.ts%22%2C%5B%22%24%24ACTION_2%22%2C%22refillHearts%22%2C%22%24%24ACTION_0%22%2C%22upsertUserProgress%22%2C%22reduceHearts%22%2C%22%24%24ACTION_1%22%5D%5D%5D&__client_imported__=true!",
+        "app/(main)/shop/page": "(action-browser)/./node_modules/.pnpm/next@14.2.21_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-progress.ts%22%2C%5B%22%24%24ACTION_2%22%2C%22refillHearts%22%2C%22%24%24ACTION_0%22%2C%22upsertUserProgress%22%2C%22reduceHearts%22%2C%22%24%24ACTION_1%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-subscription.ts%22%2C%5B%22createStripeUrl%22%2C%22%24%24ACTION_0%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/(main)/courses/page": "action-browser",
+        "app/(main)/shop/page": "action-browser"
+      }
+    },
+    "cd7654b6a14dcb6ed8d7effb42d4b44646ad35a3": {
+      "workers": {
+        "app/(main)/courses/page": "(action-browser)/./node_modules/.pnpm/next@14.2.21_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-progress.ts%22%2C%5B%22%24%24ACTION_2%22%2C%22refillHearts%22%2C%22%24%24ACTION_0%22%2C%22upsertUserProgress%22%2C%22reduceHearts%22%2C%22%24%24ACTION_1%22%5D%5D%5D&__client_imported__=true!",
+        "app/(main)/shop/page": "(action-browser)/./node_modules/.pnpm/next@14.2.21_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-progress.ts%22%2C%5B%22%24%24ACTION_2%22%2C%22refillHearts%22%2C%22%24%24ACTION_0%22%2C%22upsertUserProgress%22%2C%22reduceHearts%22%2C%22%24%24ACTION_1%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-subscription.ts%22%2C%5B%22createStripeUrl%22%2C%22%24%24ACTION_0%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/(main)/courses/page": "action-browser",
+        "app/(main)/shop/page": "action-browser"
+      }
+    },
+    "6c03000d23fb32a519109add24e77e4c3db024d0": {
+      "workers": {
+        "app/(main)/shop/page": "(action-browser)/./node_modules/.pnpm/next@14.2.21_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-progress.ts%22%2C%5B%22%24%24ACTION_2%22%2C%22refillHearts%22%2C%22%24%24ACTION_0%22%2C%22upsertUserProgress%22%2C%22reduceHearts%22%2C%22%24%24ACTION_1%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-subscription.ts%22%2C%5B%22createStripeUrl%22%2C%22%24%24ACTION_0%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/(main)/shop/page": "action-browser"
+      }
+    },
+    "87b4ff261df13d143665a7ba4811d9b3373485bf": {
+      "workers": {
+        "app/(main)/shop/page": "(action-browser)/./node_modules/.pnpm/next@14.2.21_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-progress.ts%22%2C%5B%22%24%24ACTION_2%22%2C%22refillHearts%22%2C%22%24%24ACTION_0%22%2C%22upsertUserProgress%22%2C%22reduceHearts%22%2C%22%24%24ACTION_1%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cmahav%5C%5COneDrive%5C%5CDesktop%5C%5Cspeak-easy-master%5C%5Cweb%5C%5Cactions%5C%5Cuser-subscription.ts%22%2C%5B%22createStripeUrl%22%2C%22%24%24ACTION_0%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/(main)/shop/page": "action-browser"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "ko0YsAgp1AeK+fRLPPlPVIVWoQ8ng9MkG/auHUR9F6Q="
+}
